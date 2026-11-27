@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Department of Computer Engineering</title>
+    <style>
+        @font-face { font-family: 'Poppins'; src: url('fonts/poppins-400.woff2') format('woff2'); font-weight: 400; }
+        @font-face { font-family: 'Poppins'; src: url('fonts/poppins-600.woff2') format('woff2'); font-weight: 600; }
+        @font-face { font-family: 'Poppins'; src: url('fonts/poppins-700.woff2') format('woff2'); font-weight: 700; }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', 'Segoe UI', sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #003366;
+            display: flex;
+            align-items: center;
+            padding: 22px 23px;
+        }
+
+        header img {
+            width: 95px;
+            height: 95px;
+            background: #fff;
+            margin-right: 23px;
+        }
+
+        header h1 {
+            color: #fff;
+            font-size: 38px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #0052a3;
+            display: flex;
+            justify-content: space-around;
+            padding: 22px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* Banner */
+        .banner img {
+            width: 100%;
+            height: 410px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Content */
+        .container {
+            padding: 30px 23px;
+        }
+
+        .section {
+            background: #fff;
+            padding: 23px;
+            margin-bottom: 23px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .section h2 {
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .section p {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .section ul {
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .section ul li {
+            margin-left: 0;
+        }
+
+        .news ul {
+            margin-left: 23px;
+            margin-top: 18px;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 23px;
+            margin-top: 46px;
+        }
+
+        .card {
+            background: #fff;
+            padding: 17px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+            text-align: center;
+        }
+
+        .card img {
+            width: 100%;
+            height: 233px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+        }
+
+        .card h3 {
+            font-size: 22px;
+            margin-top: 14px;
+            margin-bottom: 6px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #003366;
+            color: #fff;
+            text-align: center;
+            padding: 28px;
+            font-size: 18px;
+            margin-top: 22px;
+        }
+
+        @media (max-width: 700px) {
+            header h1 { font-size: 24px; }
+            nav { flex-wrap: wrap; gap: 12px; }
+            .gallery { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.png" alt="CE Logo">
+        <h1>Department of Computer Engineering</h1>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Faculty</a>
+        <a href="#">Laboratories</a>
+        <a href="#">Placements</a>
+        <a href="#">Contact Us</a>
+    </nav>
+
+    <!-- NEW PHOTO: banner -->
+    <div class="banner">
+        <img src="images/banner-campus.jpg" alt="CHARUSAT CSPIT Campus">
+    </div>
+
+    <div class="container">
+
+        <div class="section">
+            <h2>Welcome</h2>
+            <p>The Department of Computer Engineering at CHARUSAT provides quality education with modern laboratories, experienced faculty, industry collaborations and excellent placement opportunities.</p>
+        </div>
+
+        <div class="section">
+            <h2>Vision</h2>
+            <p>To become a center of excellence in Computer Engineering through quality education, innovation and research.</p>
+        </div>
+
+        <div class="section">
+            <h2>Mission</h2>
+            <ul>
+                <li>Deliver quality education.</li>
+                <li>Promote research activities.</li>
+                <li>Develop ethical professionals.</li>
+                <li>Strengthen industry interaction.</li>
+            </ul>
+        </div>
+
+        <div class="section news">
+            <h2>Latest News</h2>
+            <ul>
+                <li>Admissions Open 2026</li>
+                <li>AI Workshop</li>
+                <li>Hackathon Registration</li>
+                <li>Campus Placement Drive</li>
+            </ul>
+        </div>
+
+        <!-- NEW PHOTOS: gallery -->
+        <div class="gallery">
+            <div class="card">
+                <img src="images/computer-lab.jpg" alt="Computer Lab">
+                <h3>Computer Lab</h3>
+            </div>
+            <div class="card">
+                <img src="images/smart-classroom.webp" alt="Smart Classroom">
+                <h3>Smart Classroom</h3>
+            </div>
+            <div class="card">
+                <img src="images/student-activities.webp" alt="Student Activities">
+                <h3>Student Activities</h3>
+            </div>
+            <div class="card">
+                <img src="images/faculty.png" alt="CSPIT CE Faculty">
+                <h3>Faculty</h3>
+            </div>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 U &amp; P U. Patel Department of Computer Engineering | CHARUSAT</p>
+    </footer>
+
+</body>
+</html>

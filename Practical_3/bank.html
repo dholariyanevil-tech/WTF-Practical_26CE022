@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Secure Bank Ltd. client-side banking utilities built with JavaScript">
+  <title>Secure Bank - Banking Utilities</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Secure Bank Ltd.</h1>
+    <p>Check your loan eligibility, estimate EMI, calculate interest and review account options before you apply.</p>
+  </header>
+
+  <main>
+
+    <!-- 1. Loan eligibility (if / else if / nested if) -->
+    <section class="card" aria-labelledby="h-eligibility">
+      <h2 id="h-eligibility">Loan eligibility</h2>
+      <div class="fields">
+        <label>Monthly income (₹)
+          <input type="number" id="elIncome" min="0" placeholder="e.g. 60000">
+        </label>
+        <label>Existing monthly EMIs (₹)
+          <input type="number" id="elExistingEmi" min="0" placeholder="e.g. 8000">
+        </label>
+        <label>Age (years)
+          <input type="number" id="elAge" min="0" placeholder="e.g. 32">
+        </label>
+        <label>Credit score (300-900)
+          <input type="number" id="elScore" min="300" max="900" placeholder="e.g. 760">
+        </label>
+      </div>
+      <button type="button" id="btnEligibility">Check eligibility</button>
+      <div class="result" id="resEligibility" aria-live="polite"></div>
+    </section>
+
+    <!-- 2. EMI calculator (function + for loop) -->
+    <section class="card" aria-labelledby="h-emi">
+      <h2 id="h-emi">EMI calculator</h2>
+      <div class="fields">
+        <label>Loan amount (₹)
+          <input type="number" id="emiPrincipal" min="0" placeholder="e.g. 500000">
+        </label>
+        <label>Annual interest rate (%)
+          <input type="number" id="emiRate" min="0" step="0.01" placeholder="e.g. 9.5">
+        </label>
+        <label>Tenure (years)
+          <input type="number" id="emiYears" min="1" max="30" placeholder="e.g. 5">
+        </label>
+      </div>
+      <button type="button" id="btnEmi">Calculate EMI</button>
+      <div class="result" id="resEmi" aria-live="polite"></div>
+      <div class="table-wrap" id="tblEmi"></div>
+    </section>
+
+    <!-- 3. Interest calculator (switch-free, while loop) -->
+    <section class="card" aria-labelledby="h-interest">
+      <h2 id="h-interest">Simple and compound interest</h2>
+      <div class="fields">
+        <label>Principal (₹)
+          <input type="number" id="intPrincipal" min="0" placeholder="e.g. 100000">
+        </label>
+        <label>Annual rate (%)
+          <input type="number" id="intRate" min="0" step="0.01" placeholder="e.g. 7">
+        </label>
+        <label>Time (years)
+          <input type="number" id="intYears" min="1" max="50" placeholder="e.g. 5">
+        </label>
+      </div>
+      <button type="button" id="btnInterest">Calculate interest</button>
+      <div class="result" id="resInterest" aria-live="polite"></div>
+      <div class="table-wrap" id="tblInterest"></div>
+    </section>
+
+    <!-- 4. Account utility (switch + do-while) -->
+    <section class="card" aria-labelledby="h-account">
+      <h2 id="h-account">Account utility</h2>
+      <div class="fields">
+        <label>Account type
+          <select id="accType">
+            <option value="savings">Savings</option>
+            <option value="current">Current</option>
+            <option value="fixed">Fixed deposit</option>
+            <option value="recurring">Recurring deposit</option>
+          </select>
+        </label>
+        <label>Opening deposit (₹)
+          <input type="number" id="accDeposit" min="0" placeholder="e.g. 25000">
+        </label>
+      </div>
+      <button type="button" id="btnAccount">Show account details</button>
+      <div class="result" id="resAccount" aria-live="polite"></div>
+    </section>
+
+    <!-- 5. Variable scope demo (var / let / const) -->
+    <section class="card" aria-labelledby="h-scope">
+      <h2 id="h-scope">var, let and const: scope demo</h2>
+      <p class="hint">Runs a short script and prints what each declaration can and cannot see.</p>
+      <button type="button" id="btnScope">Run scope demo</button>
+      <pre class="result mono" id="resScope" aria-live="polite"></pre>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Practical 3 - ITUS102 Web Technology Framework. Estimates are indicative only.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

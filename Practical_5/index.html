@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Health Care Primary Hospital - Patient Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <center><img src="assets/hospital-logo.webp" width="160" alt="Health Care Primary Hospital logo"></center>
+    <h1>Health Care</h1>
+    <h2 style="text-align:center">Primary Hospital – New Patient Registration</h2>
+
+    <form id="registrationForm" novalidate>
+      <div class="form-group">
+        <label for="fullName">Full Name *</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" maxlength="50" required>
+        <span class="error" id="nameError"></span>
+      </div>
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input type="email" id="email" name="email" placeholder="example@email.com" maxlength="100" required>
+        <span class="error" id="emailError"></span>
+      </div>
+      <div class="form-group">
+        <label for="mobile">Mobile Number *</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="Enter 10-digit mobile number" maxlength="10" inputmode="numeric" required>
+        <span class="error" id="mobileError"></span>
+      </div>
+      <div class="form-group">
+        <label for="dob">Date of Birth *</label>
+        <input type="date" id="dob" name="dob" required>
+        <span class="error" id="dobError"></span>
+      </div>
+      <div class="form-group">
+        <label>Gender *</label>
+        <div class="radio-group">
+          <label><input type="radio" name="gender" value="Male"> Male</label>
+          <label><input type="radio" name="gender" value="Female"> Female</label>
+          <label><input type="radio" name="gender" value="Other"> Other</label>
+        </div>
+        <span class="error" id="genderError"></span>
+      </div>
+      <div class="form-group">
+        <label for="bloodGroup">Blood Group *</label>
+        <select id="bloodGroup" name="bloodGroup" required>
+          <option value="">-- Select Blood Group --</option>
+          <option value="A+">A+</option><option value="A-">A-</option>
+          <option value="B+">B+</option><option value="B-">B-</option>
+          <option value="AB+">AB+</option><option value="AB-">AB-</option>
+          <option value="O+">O+</option><option value="O-">O-</option>
+        </select>
+        <span class="error" id="bloodError"></span>
+      </div>
+      <div class="form-group">
+        <label for="address">Address *</label>
+        <textarea id="address" name="address" rows="3" maxlength="200" placeholder="Enter your address" required></textarea>
+        <span class="error" id="addressError"></span>
+      </div>
+      <div class="form-group">
+        <label for="password">Password *</label>
+        <input type="password" id="password" name="password" placeholder="Enter password" minlength="8" maxlength="30" required>
+        <div class="strength" id="passwordStrength" aria-live="polite"></div>
+        <span class="error" id="passwordError"></span>
+      </div>
+      <div class="form-group">
+        <label for="confirmPassword">Confirm Password *</label>
+        <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Re-enter password" required>
+        <span class="error" id="confirmPasswordError"></span>
+      </div>
+      <div class="form-group">
+        <label for="document">Upload ID Proof (JPG, PNG or PDF; max 5 MB)</label>
+        <input type="file" id="document" name="document" accept=".jpg,.jpeg,.png,.pdf">
+        <span class="error" id="fileError"></span>
+      </div>
+      <div class="form-group checkbox-group">
+        <label><input type="checkbox" id="terms" name="terms"> I confirm that the information provided is correct.</label>
+      </div>
+      <span class="error" id="termsError"></span>
+      <br>
+      <button type="submit">Register Patient</button>
+      <div class="success-message" id="successMessage" role="status"></div>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
